@@ -39,4 +39,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/activate-towing-parker/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/activate-towing-parker/news/rss.xml)
-- [Main resource site](https://activate-towing-parker-co.localbusinesses1.chatgpt.site/news/2026-12-18-new-parker-tow-truck-resources-give-local-drivers-more-ways/)
+- [Main resource site](https://activate-towing-parker-co.localbusinesses1.chatgpt.site/news/2026-12-21-parker-drivers-get-a-fresh-look-at-choosing-nearby-towing/)
